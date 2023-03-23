@@ -1,5 +1,5 @@
 # Performance
-Throughput testing was carried out to determine the maximum poll rate in Hz. [Commit 1734007](https://github.com/epicecu/programmor-adapters/commit/17340070065237c7329bb7575d2ee5517f774aef).
+Throughput testing was carried out to determine the maximum poll rate in Hz. [Commit 5cf5392](https://github.com/epicecu/programmor-adapters/commit/5cf539224c93d32da66026ad8795d00efae03b9e).
 
 ## Adapter
 - It seems that the Python code is able to make a round trip to a Teensy 4.1 development board running the test_e2e firmware around 21 - 23ms or 47.62 - 43.48Hz.
