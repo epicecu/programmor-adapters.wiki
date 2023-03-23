@@ -6,3 +6,6 @@ Throughput testing was carried out to determine the maximum poll rate in Hz. [Co
 
 ## Test HMI
 - The Vue application is able to receive message from the adapter at a maximum rate of 66.66ms or 15Hz
+
+## Websocket
+The connection seems drop if too many messages are backed up and waiting to emit
