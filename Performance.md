@@ -5,7 +5,7 @@ Throughput testing was carried out to determine the maximum poll rate in Hz. [Co
 - It seems that the Python code is able to make a round trip to a Teensy 4.1 development board running the test_e2e firmware around 21 - 23ms or 47.62 - 43.48Hz.
 
 ## Test HMI
-- The Vue application is able to receive message from the adapter at a maximum rate of 66.66ms or 15Hz
+- The Vue application is able to receive messages from the adapter at a maximum rate of 7Hz or an interval of 143ms
 
 ## Websocket
 The connection seems drop if too many messages are backed up and waiting to emit
