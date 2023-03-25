@@ -4,7 +4,7 @@ Throughput testing was carried out to determine the maximum poll rate in Hz. [Co
 ## Adapter
 - It seems that the Python code is able to request and receive a message from a Teensy 4.1 development board running the test_e2e firmware around 21 - 23ms or 47.62 - 43.48Hz. 
 - A message takes two 64 byte frames to deliver a request message and another two frames to receive a response, hence a single share/common message request needs 4x 64 byte USB frames to complete the transaction. 
-- A single USB write/read interaction may take around 5.5ms to complete.
+- A single Frame write/read interaction may take around 5.5ms to complete.
 
 ## Test HMI
 - The Vue application is able to receive messages from the adapter at a maximum rate of 7Hz or an interval of 143ms
